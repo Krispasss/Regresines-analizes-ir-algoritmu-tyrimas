@@ -1,0 +1,1 @@
+# Regresines-analizes-ir-algoritmu-tyrimas
